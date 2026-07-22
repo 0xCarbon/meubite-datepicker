@@ -1,7 +1,7 @@
 {
-  "name": "flowbite-datepicker",
+  "name": "@0xcarbon/meubite-datepicker",
   "version": "2.0.0",
-  "description": "A Tailwind CSS powered datepicker built with vanilla JavaScript and Flowbite",
+  "description": "A Tailwind CSS powered datepicker built with vanilla JavaScript and Flowbite (0xCarbon vendored fork of flowbite-datepicker)",
   "main": "dist/main.cjs.js",
   "module": "dist/main.esm.js",
   "exports": {
@@ -22,9 +22,15 @@
       "import": "./dist/locales/index.esm.js"
     }
   },
+  "files": [
+    "dist"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/themesberg/tailwind-datepicker"
+    "url": "git+https://github.com/0xCarbon/meubite-datepicker.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   },
   "homepage": "https://flowbite.com/docs/plugins/datepicker/",
   "scripts": {
@@ -52,6 +58,8 @@
     "@babel/preset-env": "^7.24.7",
     "@rollup/plugin-babel": "^6.0.4",
     "@rollup/plugin-commonjs": "^26.0.1",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@tailwindcss/postcss": "^4.1.17",
     "@tailwindcss/vite": "^4.1.17",
     "autoprefixer": "^10.4.0",
     "bootstrap4": "npm:bootstrap@^4.5.3",
@@ -73,8 +81,5 @@
     "uglify-es": "^3.3.9",
     "unexpected": "^12.0.0"
   },
-  "dependencies": {
-    "@rollup/plugin-node-resolve": "^15.2.3",
-    "@tailwindcss/postcss": "^4.1.17"
-  }
+  "dependencies": {}
 }
